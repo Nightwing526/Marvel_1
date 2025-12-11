@@ -1,0 +1,193 @@
+body{
+    background-image: linear-gradient(to right,rgba(65, 67, 136, 0.678), rgb(121, 1, 1));
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-image: linear-gradient(to right,rgb(2, 2, 24),red) ;
+    color: aliceblue;
+    padding: 10px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+nav ul li{
+    font-size: 18px;
+    font-family: cursive;
+    font-weight: bolder;
+    list-style: none;
+}
+.logo{
+    font-size: 18px ;
+    font-family: cursive;
+    font-weight: bolder;
+    font-style: italic ;
+}
+.heading_1
+{
+    font-family: cursive;
+    font-size: 25px;
+    color:rgb(238, 238, 238);
+    padding: 15px;
+    font-weight: bolder;
+    font-style: italic;
+    text-align: center;
+}
+.images{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;   
+}
+.movies{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;   
+}
+.box{
+    background-image: linear-gradient(to bottom,rgb(43, 145, 2),rgba(187, 187, 5, 0.788),rgba(112, 5, 5, 0.726),black);
+    height: 310px;
+    width: 370px;
+    padding: 20px 20px;
+    border: 2px solid rgb(78, 32, 32);
+    text-align: justify;
+    color:white;
+    font-family: cursive;
+    font-style: italic;
+}
+.link{
+    color: white ;
+    text-decoration: none;
+}
+
+.c_button{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 120px;
+}
+.t-button{
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bolder;
+    width: 120%;
+    padding: 4px 6px;
+    border: 2px solid teal;
+    color: white ;
+    background-color: #2947aa;
+    transition: all 1.5s;
+}
+.t-button:hover{
+    border: 2px solid #2947aa;
+    background-color: white;
+}
+.t-link{
+    color: white;
+    text-decoration: none;
+}
+.t-link:hover{
+    color: teal ;
+}
+.I-button{
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bolder;
+    width: 120%;
+    padding: 4px 6px;
+    border: 3px solid rgba(85, 17, 17, 0.829);
+    color: white ;
+    background-color: rgba(141, 123, 23, 0.945);
+    transition: all 1.5s;
+}
+.I-button:hover{
+    border: 3px solid white;
+    background-color: rgba(85, 17, 17, 0.829);
+}
+.I-link{
+    color: white;
+    text-decoration: none;
+}
+.I-link:hover{
+    color: rgba(141, 123, 23, 0.945);
+    text-decoration: none;
+}
+.D-button{
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bolder;
+    width: 120%;
+    padding: 4px 6px;
+    border: 3px solid black;
+    color: white ;
+    background-color:rgb(107, 17, 17);
+    transition: all 1.5s;
+}
+.D-button:hover{
+    border: 3px solid black;
+    background-color:white;
+}
+.D-link{
+    color: white;
+    text-decoration: none;
+}
+.D-link:hover{
+    color: rgb(107, 17, 17);
+    text-decoration: none;
+}
+.m_button{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 15px;
+    gap: 610px;
+}
+.h_btn{
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bolder;
+    width: 120%;
+    padding: 4px 6px;
+    border: 3px solid black;
+    background-color: #34457e;
+    transition: all 1.5s;    
+}
+.h_btn:hover{
+    border: 3px solid #34457e;
+    background-color: green;
+}
+.h_link{
+    color: white;
+    text-decoration: none;
+}
+.dw_btn{
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bolder;
+    width: 120%;
+    padding: 4px 6px;
+    border: 3px solid black;
+    background-color: rgb(107, 17, 17);
+    transition: all 1.5s;
+}
+.dw_btn:hover{
+    background-color: rgba(141, 123, 23, 0.945);
+     border: 3px solid #34457e ;
+}
+.dw_link{
+    color: white;
+    text-decoration: none;
+}
+
+footer{
+    display: flex;
+    font-family: cursive;
+    font-weight: bold ;
+    font-style: italic;
+    justify-content: center;
+    background-image: linear-gradient(to right,rgb(2, 2, 24),red) ;
+    color: aliceblue;
+    padding: 10px;    
+}
+*{
+    padding: 0;
+    margin: 0;
+}
